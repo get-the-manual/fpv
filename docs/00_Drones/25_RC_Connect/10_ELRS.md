@@ -143,6 +143,11 @@ ELRS использует двунаправленный протокол на �
 ![](ELRS_16_channels.jpg)
 
 ## Статьи и видео
+
+[ExpressLRS^: чем отличаются Gemini и Gemini X - YouTube:DRONOFLY_FPV](https://www.youtube.com/shorts/5vskQ0bIEzg)  
+[Поддерживает ли твоя аппаратура ELRS Gemini - YouTube:DRONOFLY_FPV](https://www.youtube.com/shorts/7Rx6-A2ctp4)  
+[Поддерживает ли твой приемник ELRS Gemini - YouTube:DRONOFLY_FPV](https://www.youtube.com/shorts/nnJahduYnl4)  
+
 [ExpressLRS - взгляд изнутри. Принципы, алгоритмы, форматы... Youtube: Petrokey](https://www.youtube.com/watch?v=WoXPkvHTBi4)  
 
 [LoRa. Обьясняем "на пальцах". Модуляция, распространение, помехоустойчивость. Применение в FPV. YouTube: Хобби - летать.](https://www.youtube.com/watch?v=-piespM0M-k)
